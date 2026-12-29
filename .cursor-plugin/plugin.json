@@ -1,0 +1,21 @@
+{
+  "name": "sidemail",
+  "displayName": "Sidemail",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0",
+    "grokbot": "never"
+  },
+  "description": "Send transactional emails and marketing campaigns, manage domains, templates, contacts, and inbound routes, and debug email delivery in your Sidemail project.",
+  "author": {
+    "name": "Sidemail",
+    "email": "support@sidemail.io"
+  },
+  "homepage": "https://sidemail.io/docs/mcp-server/",
+  "repository": "https://github.com/sidemail/sidemail-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": ["email", "transactional email", "email api", "email marketing", "newsletter", "deliverability", "mcp"],
+  "category": "integrations",
+  "mcpServers": "./mcp.json"
+}
